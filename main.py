@@ -23,6 +23,133 @@ st.set_page_config(
     layout="centered"
 )
 
+# --------------------------------------------------------------------------
+# Dark theme styling
+# --------------------------------------------------------------------------
+st.markdown(
+    """
+    <style>
+
+    .stApp {
+        background-color: #0F1117;
+        color: #E5E7EB;
+    }
+
+    .block-container {
+        padding-top: 1.5rem;
+    }
+
+    h1, h2, h3 {
+        color: #93C5FD;
+    }
+
+    p, span, label, div {
+        color: #E5E7EB;
+    }
+
+    /* Sidebar */
+    [data-testid="stSidebar"] {
+        background-color: #131722;
+        border-right: 1px solid #262B3A;
+    }
+    [data-testid="stSidebar"] * {
+        color: #E5E7EB !important;
+    }
+
+    /* Buttons */
+    .stButton>button {
+        width: 100%;
+        background-color: #1E3A8A;
+        color: white;
+        border-radius: 10px;
+        height: 3em;
+        font-size: 18px;
+        font-weight: bold;
+        border: none;
+    }
+
+    .stButton>button:hover {
+        background-color: #2C4CA8;
+        color: white;
+    }
+
+    /* Metric cards / containers */
+    .metric-card {
+        background-color: #1A1D27;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0px 2px 8px rgba(0,0,0,0.4);
+        border: 1px solid #2A2E3A;
+        color: #E5E7EB;
+    }
+
+    /* Chat message bubbles */
+    [data-testid="stChatMessage"] {
+        background-color: #1A1D27;
+        border: 1px solid #2A2E3A;
+        border-radius: 12px;
+        padding: 0.75rem 1rem;
+        margin-bottom: 0.5rem;
+    }
+    [data-testid="stChatMessage"] p {
+        color: #E5E7EB !important;
+    }
+
+    /* Chat input box */
+    [data-testid="stChatInput"] {
+        background-color: #1A1D27 !important;
+        border: 1px solid #2A2E3A !important;
+        border-radius: 10px !important;
+    }
+    [data-testid="stChatInput"] textarea {
+        background-color: #1A1D27 !important;
+        color: #E5E7EB !important;
+    }
+
+    /* Text inputs / textareas / selects / sliders */
+    .stTextInput input, .stTextArea textarea, .stSelectbox > div > div {
+        background-color: #1A1D27 !important;
+        color: #E5E7EB !important;
+        border: 1px solid #2A2E3A !important;
+        border-radius: 8px !important;
+    }
+    .stSlider [data-baseweb="slider"] {
+        color: #93C5FD !important;
+    }
+
+    /* Divider */
+    hr {
+        border-color: #262B3A !important;
+    }
+
+    /* Success / Error / Info / Warning boxes */
+    .stSuccess, .stError, .stWarning, .stInfo {
+        border-radius: 10px !important;
+    }
+
+    /* Download buttons */
+    .stDownloadButton > button {
+        background-color: #1A1D27 !important;
+        color: #E5E7EB !important;
+        border: 1px solid #2A2E3A !important;
+        border-radius: 8px !important;
+    }
+    .stDownloadButton > button:hover {
+        background-color: #262B3A !important;
+    }
+
+    /* Checkbox label */
+    .stCheckbox label p {
+        color: #E5E7EB !important;
+    }
+    .e1yxiy6j6{
+    display: none;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 
 st.title("🤖 Conversational AI Chatbot")
 st.caption("Built with Streamlit + Langchain + Groq Cloud API")
